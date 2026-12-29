@@ -1,5 +1,3 @@
-Shlen Box
-
 A private space for difficult conversations.
 
 Shlen Box is a self-hosted, AI-assisted communication platform designed for two people navigating complex interpersonal conversations, differing communication styles, and recurring misunderstandings.
